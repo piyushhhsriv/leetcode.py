@@ -13,7 +13,7 @@ Each solution lives in its own file, named by problem number and title:
 
 | Easy | Medium | Hard | Total |
 |------|--------|------|-------|
-| 0    | 0      | 0    | 0     |
+| 1    | 0      | 0    | 0     |
 
 ## Notes
 
